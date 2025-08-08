@@ -1,0 +1,9 @@
+yfinance
+pandas
+ta
+numpy
+scikit-learn
+matplotlib
+gspread
+google-auth
+schedule

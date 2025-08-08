@@ -1,0 +1,9 @@
+2025-08-08 02:18:22,775 — INFO — Connected to Google Sheets successfully.
+2025-08-08 02:24:50,118 — INFO — Connected to Google Sheets successfully.
+2025-08-08 02:30:55,057 — INFO — Connected to Google Sheets successfully.
+2025-08-08 02:39:21,942 — INFO — Connected to Google Sheets successfully.
+2025-08-08 15:42:41,033 — ERROR — Failed to connect to Google Sheets: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-08-08 15:47:53,416 — INFO — Connected to Google Sheets successfully.
+2025-08-08 16:04:42,992 — INFO — Connected to Google Sheets successfully.
+2025-08-09 00:52:29,134 — ERROR — Failed to connect to Google Sheets: APIError: [503]: The service is currently unavailable.
+2025-08-09 00:54:55,887 — INFO — Connected to Google Sheets successfully.
